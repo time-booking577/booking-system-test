@@ -17,9 +17,11 @@ export default async function Page() {
     String(user?.publicMetadata?.role)
       .toLowerCase();
 
-  if (role !== "admin") {
-    redirect("/admin");
-  }
+      console.log("ROLE =", role);
+
+  // if (role !== "admin") {
+  //   redirect("/admin");
+  // }
 
   return <UsersClientPage />;
 }

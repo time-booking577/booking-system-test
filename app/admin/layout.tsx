@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { UserButton } from "@clerk/nextjs";
 
 import {
   LayoutDashboard,
@@ -99,12 +100,14 @@ export default function AdminLayout({
           </div>
         </div>
 
-        <div className="mt-10 flex items-center gap-4 border border-zinc-200 rounded-2xl p-4 bg-white">
-          <div>
-            <p className="font-semibold">Admin</p>
-            <p className="text-sm text-zinc-500">{role}</p>
-          </div>
-        </div>
+       <div className="mt-10 flex items-center gap-4 border border-zinc-200 rounded-2xl p-4 bg-white">
+  <UserButton />
+
+  <div>
+    <p className="font-semibold">Admin</p>
+    <p className="text-sm text-zinc-500">{role}</p>
+  </div>
+</div> 
       </aside>
 
       <main className="flex-1 p-10">{children}</main>
